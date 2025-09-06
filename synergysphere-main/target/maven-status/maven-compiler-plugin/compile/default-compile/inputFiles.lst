@@ -1,0 +1,13 @@
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\interfaces\rest\dto\ApiResponse.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\interfaces\rest\dto\ChangePasswordRequest.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\application\user\UserApplicationService.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\domain\identity\UserRepository.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\application\user\dto\CreateUserCommand.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\application\user\dto\UpdateUserCommand.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\infrastructure\security\PasswordEncoder.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\infrastructure\persistence\UserJpaRepository.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\interfaces\rest\UserController.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\infrastructure\persistence\UserRepositoryImpl.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\SynergySphereApplication.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\application\user\dto\UserDto.java
+D:\SynergySphere\synergysphere-main\src\main\java\com\synergysphere\infrastructure\security\BCryptPasswordEncoder.java

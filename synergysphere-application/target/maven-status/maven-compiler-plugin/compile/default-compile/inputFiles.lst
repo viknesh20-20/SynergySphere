@@ -1,0 +1,12 @@
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\usecases\collaboration\CreateProjectUseCase.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\ChatChannelRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\usecases\collaboration\CreateTaskUseCase.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\usecases\identity\RegisterUserUseCase.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\ProjectRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\FileMetadataRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\usecases\collaboration\CreateTeamUseCase.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\TeamRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\UserRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\MessageRepository.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\usecases\identity\AuthenticateUserUseCase.java
+D:\SynergySphere\synergysphere-application\src\main\java\com\synergysphere\application\ports\TaskRepository.java
